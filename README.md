@@ -6,7 +6,7 @@
 
 <p align="center">
   A fast, native file manager for Windows, macOS and Linux.<br>
-  <a href="https://github.com/mmysticaa/warren-releases/releases/latest"><b>Download the latest version</b></a>
+  <a href="https://github.com/Aneion-LLC/warren/releases/latest"><b>Download the latest version</b></a>
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
 
 ## Download
 
-Grab the file for your system from the [latest release](https://github.com/mmysticaa/warren-releases/releases/latest).
+Grab the file for your system from the [latest release](https://github.com/Aneion-LLC/warren/releases/latest).
 
 | System | File |
 | --- | --- |
