@@ -19,6 +19,7 @@
 - **Tabs and dual pane.** Keep folders open in tabs, or show two side by side and copy or move between them.
 - **List and icon views** with sortable columns, picture thumbnails and a proper icon for every kind of file.
 - **Preview panel** for pictures, text and code, with file details and what's inside folders.
+- **Archives, like WinRAR.** Open ZIP, 7z, RAR and TAR files like folders, preview and open what's inside, and extract all of it or just what you pick. Make ZIP, 7z and TAR archives, with a password if you like, and add, rename or delete files inside a zip.
 - **Find things fast.** Filter as you type, press Enter to search every subfolder, or just start typing a name to jump to it.
 - **Drag and drop** between folders, tabs and panes, and from other apps. Big copies run in the background with progress and cancel.
 - **Trash with restore**, bookmarks, and your drives with free space at a glance.
@@ -28,6 +29,10 @@
 
 <p align="center">
   <img src="screenshots/icons.png" alt="Icon view with picture thumbnails in the Light theme">
+</p>
+
+<p align="center">
+  <img src="screenshots/archives.png" alt="A zip file open like a folder, with a picture inside it previewed and Extract buttons above the list">
 </p>
 
 <p align="center">
@@ -66,3 +71,16 @@ Grab the file for your system from the [latest release](https://github.com/Aneio
 | Ctrl+, | Settings |
 
 On a Mac, use Cmd instead of Ctrl. All shortcuts are in **Menu > Keyboard Shortcuts**.
+
+## Credits
+
+RAR support uses the UnRAR source code by Alexander Roshal. From its license:
+
+> UnRAR source code may be used in any software to handle RAR archives without limitations free
+> of charge, but cannot be used to develop RAR (WinRAR) compatible archiver and to re-create RAR
+> compression algorithm, which is proprietary. Distribution of modified UnRAR source code in
+> separate form or as a part of other software is permitted, provided that full text of this
+> paragraph, starting from "UnRAR source code" words, is included in license, or in
+> documentation if license is not available, and in source code comments of resulting package.
+
+So Warren can open and extract RAR files, but not make them.
