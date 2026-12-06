@@ -22,7 +22,8 @@
 - **Preview panel** for pictures, text and code, with file details and what's inside folders.
 - **Archives, like WinRAR.** Open ZIP, 7z, RAR and TAR files like folders, preview and open what's inside, and extract all of it or just what you pick. Make ZIP, 7z and TAR archives, with a password if you like, and add, rename or delete files inside a zip.
 - **Text editor.** Line numbers, syntax colors for common languages, find and replace, go to line, undo and redo. Keeps each file's encoding and line endings, and tells you when the file changed on disk.
-- **Picture viewer.** Zoom, pan, rotate, flip and fullscreen, arrow keys to step through the folder, and animated GIFs that play.
+- **Picture viewer.** Zoom, pan, rotate, flip and fullscreen, arrow keys to step through the folder, and animated GIFs that play. Right-click to copy the picture, set it as your desktop background or move it to the trash.
+- **Media player** (Windows and Linux). Music and videos play in Warren's own window, using the codecs your system already has: a seek bar that shows the time under your pointer, 10-second skips, speeds from 0.5x to 2x, repeat, frame by frame, full screen, and album art with the song's title, artist and album. Copy a video frame or the album art in one click.
 - **Hex viewer** for any other file, even huge ones.
 - **Real windows.** Settings, Properties, the trash, every dialog and the viewers open as windows of their own that you can move anywhere.
 - **Find things fast.** Filter as you type, press Enter to search every subfolder, or just start typing a name to jump to it.
@@ -34,6 +35,15 @@
 
 <p align="center">
   <img src="screenshots/icons.png" alt="Icon view with picture thumbnails in the Light theme">
+</p>
+
+<p align="center">
+  <img src="screenshots/player-video.png" width="63%" alt="Warren's media player showing a video, with the seek bar, skip buttons, volume and speed below it">
+  <img src="screenshots/player-music.png" width="34%" alt="Warren's media player playing a song, with its album art, title, artist and album">
+</p>
+
+<p align="center">
+  <img src="screenshots/viewer-menu.png" alt="The picture viewer's right-click menu: copy image, copy path, rotate, mirror, fit, actual size, full screen, set as desktop background, show in folder and move to trash">
 </p>
 
 <p align="center">
@@ -74,6 +84,8 @@ Grab the file for your system from the [latest release](https://github.com/Aneio
 | Ctrl+1, Ctrl+2 | List view, icon view |
 | Ctrl+D | Bookmark this folder |
 | Ctrl+, | Settings |
+
+In the media player: Space plays and pauses, ← and → skip 5 seconds, ↑ and ↓ change the volume, [ and ] change the speed, and F goes full screen. In the picture viewer, Ctrl+C copies the picture.
 
 On a Mac, use Cmd instead of Ctrl. All shortcuts are in **Menu > Keyboard Shortcuts**.
 
