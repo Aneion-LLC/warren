@@ -16,16 +16,21 @@
 ## Features
 
 - **Starts instantly.** One small native app. No Electron, no runtime to install.
-- **Tabs and dual pane.** Keep folders open in tabs, or show two side by side and copy or move between them.
+- **Tabs and dual pane.** Keep folders open in tabs, or show two side by side, sized however you like, and copy or move between them.
+- **One Warren, many tabs.** Folders and archives you open from File Explorer or a terminal open as a new tab in the Warren that's already open. Rather have a window each? Pick that in Settings.
 - **List and icon views** with sortable columns, picture thumbnails and a proper icon for every kind of file.
 - **Preview panel** for pictures, text and code, with file details and what's inside folders.
 - **Archives, like WinRAR.** Open ZIP, 7z, RAR and TAR files like folders, preview and open what's inside, and extract all of it or just what you pick. Make ZIP, 7z and TAR archives, with a password if you like, and add, rename or delete files inside a zip.
+- **Text editor.** Line numbers, syntax colors for common languages, find and replace, go to line, undo and redo. Keeps each file's encoding and line endings, and tells you when the file changed on disk.
+- **Picture viewer.** Zoom, pan, rotate, flip and fullscreen, arrow keys to step through the folder, and animated GIFs that play.
+- **Hex viewer** for any other file, even huge ones.
+- **Real windows.** Settings, Properties, the trash, every dialog and the viewers open as windows of their own that you can move anywhere.
 - **Find things fast.** Filter as you type, press Enter to search every subfolder, or just start typing a name to jump to it.
 - **Drag and drop** between folders, tabs and panes, and from other apps. Big copies run in the background with progress and cancel.
 - **Trash with restore**, bookmarks, and your drives with free space at a glance.
 - **Nine themes and nine accent colors**, from Light and Sand to pure black Midnight. Automatic follows your system.
 - **Click to update.** Warren lets you know when a new version is out and installs it for you.
-- **Default file manager, if you want.** On Windows and Linux, Warren can open your folders instead of File Explorer or Files, and hand them back anytime.
+- **Default file manager, if you want.** On Windows and Linux, Warren can open your folders instead of File Explorer or Files, and hand them back anytime. On Linux that includes "Show in folder" from your browser and archives you open from it.
 
 <p align="center">
   <img src="screenshots/icons.png" alt="Icon view with picture thumbnails in the Light theme">
