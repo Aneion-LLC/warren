@@ -22,12 +22,16 @@
 - **Preview panel** for pictures, text and code, with file details and what's inside folders.
 - **Archives, like WinRAR.** Open ZIP, 7z, RAR and TAR files like folders, preview and open what's inside, and extract all of it or just what you pick. Make ZIP, 7z and TAR archives, with a password if you like, and add, rename or delete files inside a zip.
 - **Text editor.** Line numbers, syntax colors for common languages, find and replace, go to line, undo and redo. Keeps each file's encoding and line endings, and tells you when the file changed on disk.
-- **Picture viewer.** Zoom, pan, rotate, flip and fullscreen, arrow keys to step through the folder, and animated GIFs that play. Right-click to copy the picture, set it as your desktop background or move it to the trash.
-- **Media player** (Windows and Linux). Music and videos play in Warren's own window, using the codecs your system already has: a seek bar that shows the time under your pointer, 10-second skips, speeds from 0.5x to 2x, repeat, frame by frame, full screen, and album art with the song's title, artist and album. Copy a video frame or the album art in one click.
+- **Picture viewer.** Zoom, pan, rotate, flip and fullscreen, arrow keys to step through the folder, animated GIFs that play, and iPhone photos (HEIC) on Windows. Turned photos save without losing quality. Right-click to copy the picture, set it as your desktop background or move it to the trash.
+- **Media player** (Windows and Linux). Music and videos play in Warren's own window, using the codecs your system already has: a seek bar that shows the time under your pointer, 10-second skips, speeds from 0.5x to 2x, repeat, frame by frame, full screen, and album art with the song's title, artist and album. It remembers where you stopped in long videos, shows subtitles, switches sound tracks and works with your keyboard's media keys. Copy a video frame or the album art in one click.
 - **Hex viewer** for any other file, even huge ones.
 - **Real windows.** Settings, Properties, the trash, every dialog and the viewers open as windows of their own that you can move anywhere.
-- **Find things fast.** Filter as you type, press Enter to search every subfolder, or just start typing a name to jump to it.
-- **Drag and drop** between folders, tabs and panes, and from other apps. Big copies run in the background with progress and cancel.
+- **Find things fast.** Filter as you type, press Enter to search every subfolder, or just start typing a name to jump to it. Patterns like `*.pdf` or `IMG_*.jpg` work too, and Back takes you from a folder you opened straight back to your search results. Switch a search to **Contents** to find files by the words inside them (text, code, and Word, OpenDocument, PowerPoint and Excel files), each shown with the line it was found on.
+- **Pick with the mouse.** Drag a box around files to select them (hold Ctrl to add more), and Back and Forward return to the same spot in a folder with the same files selected.
+- **Drag and drop anywhere.** Between folders, tabs and panes, into other apps and out of them. Drag files straight out of a zip, 7z or RAR and Warren unpacks them on the way. Hold files over a tab or folder and it opens, so you can go deeper before you let go, and a label by the pointer says whether they'll be moved or copied. Big copies run in the background with progress and cancel.
+- **Undo.** Ctrl+Z takes back moves, copies, renames and trips to the trash, and Replace keeps the old file in the trash until the new one is safely copied. When something goes wrong, Warren says why in plain words and can try again.
+- **Rename many files at once** with numbers, find and replace or added text, and a preview of every new name.
+- **Search this PC.** Find any file on your drives in an instant. The list of names stays on your PC and can be turned off in Settings.
 - **Trash with restore**, bookmarks, and your drives with free space at a glance.
 - **Nine themes and nine accent colors**, from Light and Sand to pure black Midnight. Automatic follows your system.
 - **Click to update.** Warren lets you know when a new version is out and installs it for you.
