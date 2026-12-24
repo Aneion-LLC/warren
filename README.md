@@ -16,9 +16,10 @@
 ## Features
 
 - **Starts instantly.** One small native app. No Electron, no runtime to install.
-- **Tabs and dual pane.** Keep folders open in tabs, or show two side by side, sized however you like, and copy or move between them.
+- **Tabs and dual pane.** Keep folders open in tabs (middle-click a folder to open it in one, Ctrl+Shift+T brings back one you closed), or show two side by side, sized however you like, and copy or move between them.
 - **One Warren, many tabs.** Folders and archives you open from File Explorer or a terminal open as a new tab in the Warren that's already open. Rather have a window each? Pick that in Settings.
-- **List and icon views** with sortable columns, picture thumbnails and a proper icon for every kind of file.
+- **List and icon views** with sortable columns, a proper icon for every kind of file, and thumbnails for pictures and album covers (for videos, PDFs and documents too on Windows and Linux).
+- **Recent.** The files and folders you opened lately, at the top of the sidebar. Clear the list or turn it off in Settings.
 - **Preview panel** for pictures, text and code, with file details and what's inside folders.
 - **Archives, like WinRAR.** Open ZIP, 7z, RAR and TAR files like folders, preview and open what's inside, and extract all of it or just what you pick. Make ZIP, 7z and TAR archives, with a password if you like, and add, rename or delete files inside a zip.
 - **Text editor.** Line numbers, syntax colors for common languages, find and replace, go to line, undo and redo. Keeps each file's encoding and line endings, and tells you when the file changed on disk.
@@ -73,7 +74,7 @@ Grab the file for your system from the [latest release](https://github.com/Aneio
 
 **macOS.** Open the .dmg and drag Warren to Applications. Warren isn't notarized by Apple yet, so the first time, right-click it and choose **Open**.
 
-**Ubuntu and Zorin.** Double-click the .deb, or run `sudo apt install ./warren_*_amd64.deb`. Works on X11 and Wayland.
+**Ubuntu and Zorin.** Double-click the .deb, or run `sudo apt install ./warren_*_amd64.deb`. Works on X11 and Wayland (there it runs through XWayland, so files can be dragged to and from other apps).
 
 ## Keyboard shortcuts
 
